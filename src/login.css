@@ -1,0 +1,168 @@
+.auth-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  background: var(--bg-page);
+  width: 100%;
+  min-height: 100vh;
+  padding: 32px 20px;
+}
+
+.auth-box {
+  width: 100%;
+  max-width: 440px;
+  background: #ffffff;
+  padding: 44px 36px;
+  position: relative;
+  border-radius: 20px;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-lg);
+}
+
+.back-btn {
+  background: #f1f5f9;
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  font-size: 18px;
+  color: var(--text-sub);
+  cursor: pointer;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.back-btn:hover {
+  background: #e2e8f0;
+  color: var(--text-main);
+}
+
+.auth-card {
+  text-align: center;
+}
+
+.auth-card h2 {
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--theme-color);
+  margin: 4px 0 6px 0;
+  letter-spacing: -0.5px;
+}
+
+.sub-title {
+  font-size: 15px;
+  color: var(--text-sub);
+  margin: 0 0 28px 0;
+}
+
+.error-alert {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #dc2626;
+  font-size: 13.5px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  border: 1px solid var(--border-color);
+  background: #f8fafc;
+  font-size: 15px;
+  color: var(--text-main);
+  border-radius: 12px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.auth-card input:focus {
+  background: #ffffff;
+  border-color: var(--theme-color);
+  box-shadow: 0 0 0 3px var(--theme-light);
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 15px;
+  background: var(--theme-color);
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 15.5px;
+  margin-top: 8px;
+  border-radius: 12px;
+  transition: background 0.2s ease;
+}
+
+.submit-btn:hover {
+  background: var(--theme-hover);
+}
+
+.auth-side-branding {
+  max-width: 360px;
+}
+
+.auth-side-logo {
+  font-size: 64px;
+  font-weight: 900;
+  letter-spacing: -1px;
+  color: var(--theme-color);
+  margin-bottom: 12px;
+}
+
+.auth-side-desc {
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--text-sub);
+  margin: 0;
+}
+
+.signup-link-box {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-color);
+}
+
+.signup-link-box p {
+  font-size: 13.5px;
+  color: var(--text-muted);
+  margin: 0 0 10px 0;
+}
+
+.signup-link-box button {
+  padding: 9px 18px;
+  background: var(--theme-light);
+  color: var(--theme-color);
+  font-weight: 600;
+  border: none;
+  font-size: 13.5px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.15s ease;
+}
+
+.signup-link-box button:hover {
+  background: #e0e4ff;
+}
+
+@media (max-width: 860px) {
+  .auth-side-branding {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-box {
+    padding: 36px 22px;
+  }
+}

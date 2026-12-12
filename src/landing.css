@@ -1,0 +1,137 @@
+.landing-container {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+  display: flex;
+  flex-direction: column;
+}
+
+.landing-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 48px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.landing-header .logo {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin: 0;
+  color: var(--theme-color);
+}
+
+.auth-btns {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-outline {
+  padding: 9px 18px;
+  border: 1px solid var(--border-color);
+  background: #ffffff;
+  color: var(--text-main);
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: all 0.15s ease;
+}
+
+.btn-outline:hover {
+  background: #f1f5f9;
+}
+
+.btn-primary {
+  padding: 9px 18px;
+  border: none;
+  background: var(--theme-color);
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: all 0.15s ease;
+}
+
+.btn-primary:hover {
+  background: var(--theme-hover);
+}
+
+.landing-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 24px;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.landing-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  background: var(--theme-light);
+  color: var(--theme-color);
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.landing-content h2 {
+  font-size: 40px;
+  font-weight: 800;
+  color: var(--text-main);
+  margin: 0 0 20px 0;
+  line-height: 1.35;
+  letter-spacing: -0.8px;
+}
+
+.landing-content p {
+  color: var(--text-sub);
+  font-size: 17px;
+  line-height: 1.6;
+  margin: 0 0 40px 0;
+}
+
+.center-btns {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn-lg {
+  padding: 14px 32px;
+  font-size: 16px;
+  border-radius: 12px;
+}
+
+@media (max-width: 640px) {
+  .landing-header {
+    padding: 14px 20px;
+  }
+
+  .landing-content h2 {
+    font-size: 28px;
+  }
+
+  .landing-content p {
+    font-size: 15px;
+  }
+
+  .center-btns {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .btn-lg {
+    width: 100%;
+  }
+}
